@@ -1,4 +1,5 @@
 Phong Nguyen
+
 I finished the ERD, and start to implement it into salesforce.
 I created custom objects and establish some lookup and master details relationship between them.
 
