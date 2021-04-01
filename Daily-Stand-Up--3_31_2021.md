@@ -21,3 +21,7 @@ Steven Fernandez
 
 Completed my ERD, and implemented objects into salesforce and finished the relationships.
 roadblock: figuring out when to use master detail vs lookup for my relationships.
+
+Ali Akam
+Finished my ERD and will start implementing it on salesforce. 
+Doing Trailhead admin beginner.
