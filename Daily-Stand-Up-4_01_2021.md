@@ -2,7 +2,7 @@ Abdulloh Yoldoshev:
 Finishing up with implementation of data model. 
 
 Ali Akam:
-Finish ERD.
+Finished creating objects and relationships. Finishing up the fields for each object.
 
 Anand Joshi:
 Finished up relationship, working on security
