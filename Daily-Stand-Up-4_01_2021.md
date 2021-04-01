@@ -1,5 +1,5 @@
 Abdulloh Yoldoshev:
-Finishing up ERD.
+Finishing up with implementation of data model. 
 
 Ali Akam:
 Finish ERD.
