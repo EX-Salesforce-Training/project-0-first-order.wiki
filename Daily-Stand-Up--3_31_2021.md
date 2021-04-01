@@ -13,9 +13,11 @@ I didn't get the chance to finish the relationship.
 
 **For roadblock**, it took me awhile to figure out how to view the tabs on my apps.
 
-# Anand Joshi – changed from 401 to a supply store, finished erd, starting fields today
+# Anand Joshi – 
+changed from 401 to a supply store, finished erd, starting fields today
 
-# Jared Longnecker - Finished ERD, finished implementing objects and relationships, began implementing fields.
+# Jared Longnecker - 
+Finished ERD, finished implementing objects and relationships, began implementing fields.
 
 # Steven Fernandez
 
