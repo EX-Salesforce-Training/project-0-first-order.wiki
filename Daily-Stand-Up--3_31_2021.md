@@ -22,7 +22,8 @@ Finished ERD, finished implementing objects and relationships, began implementin
 # Steven Fernandez
 
 Completed my ERD, and implemented objects into salesforce and finished the relationships.
-**roadblock:** figuring out when to use master detail vs lookup for my relationships.
+**roadblock:** 
+figuring out when to use master detail vs lookup for my relationships.
 
 # Ali Akam -
 
