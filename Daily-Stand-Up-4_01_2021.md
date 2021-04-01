@@ -5,7 +5,7 @@ Ali Akam:
 Finish ERD.
 
 Anand Joshi:
-Finishing up relationship, working on security
+Finished up relationship, working on security
 
 Danny Tran:
 Finishing up ERD. Looked into security.
