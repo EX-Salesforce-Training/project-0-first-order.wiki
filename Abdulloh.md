@@ -1,1 +1,0 @@
-Thinking about what company to make and ERD for. 
