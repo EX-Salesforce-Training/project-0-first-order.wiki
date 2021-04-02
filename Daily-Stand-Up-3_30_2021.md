@@ -13,3 +13,6 @@ Working on ERD.
 # Ali Akam
 Decided what business I will use for this first project.
 Started working on ERD. 
+
+# Anand Joshi
+Started working on ERD.
