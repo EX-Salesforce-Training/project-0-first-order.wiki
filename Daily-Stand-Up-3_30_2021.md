@@ -16,3 +16,6 @@ Started working on ERD.
 
 # Anand Joshi
 Started working on ERD.
+
+# Steven Fernandez
+continued implementing my ERD model into salesforce
