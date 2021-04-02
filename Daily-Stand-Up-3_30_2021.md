@@ -20,5 +20,5 @@ Started working on ERD.
 # Steven Fernandez
 continued implementing my ERD model into salesforce
 
-#Abdulloh
+# Abdulloh
 Working on ERD for Steam. 
