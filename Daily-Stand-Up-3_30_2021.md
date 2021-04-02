@@ -22,3 +22,6 @@ continued implementing my ERD model into salesforce
 
 # Abdulloh
 Working on ERD for Steam. 
+
+# Jared Longnecker
+Finished working on ERD, began work on implementing the ERD into salesforce. No major roadblocks, just figuring out and cementing the semantics.
