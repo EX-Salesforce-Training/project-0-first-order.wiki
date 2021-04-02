@@ -8,3 +8,8 @@ Finished first draft of ERD.
 Working on ERD. 
 
 **Roadblock:** Processing payment for the student. I created a custom object called payment for processing books and classes object. This turned out to be an invoice automation process where students can add books and classes to their cart and invoice will be generated. So  
+
+
+# Ali Akam
+Decided what business I will use for this first project.
+Started working on ERD. 
