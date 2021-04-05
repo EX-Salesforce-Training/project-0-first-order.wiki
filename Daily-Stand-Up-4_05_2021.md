@@ -22,4 +22,4 @@ Finish security and ui.
 Roadblock, problem with dynamic form. Can't see dynamic form 
 
 Steven Fernandez:
-Finish security.
+Finish security. developing his ui customization. 
