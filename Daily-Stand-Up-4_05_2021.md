@@ -4,12 +4,13 @@ Finished security. Started designed page layouts. Working on UI customization.
 
 # Ali Akam:
 
-Finish security, profile and permission set.
-Worked on ui. 
+Finished security, profile and permission set. Studied for the test.
+Made the app Dream car for my business. Added custom tabs for car, location and schedule.
+Fixing up how the layout looks for certain tabs now. 
 
 # Anand Joshi:
 
-Finished security. Studied for exam. Working on UI customization.
+Finished security. Studied for exam. Working on UI.
 
 # Danny Tran:
 
