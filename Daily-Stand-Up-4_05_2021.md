@@ -1,1 +1,25 @@
-Placehold
+Abdulloh Yoldoshev:
+Finished security.
+
+Ali Akam:
+Finish security, profile and permission set.
+Worked on ui. 
+
+Anand Joshi:
+Finish security. 
+Study for exam.
+
+Danny Tran:
+Finish security, working on ui.
+Implemented record type, dynamic form.
+
+Jared Longnecker:
+Finished up with ui.
+Implemented quick action, record type, dynamic form, multiple different pages.
+
+Phong Nguyen:
+Finish security and ui.
+Roadblock, problem with dynamic form. Can't see dynamic form 
+
+Steven Fernandez:
+Finish security.
