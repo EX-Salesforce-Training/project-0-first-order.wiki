@@ -30,4 +30,4 @@ Roadblock, problem with dynamic form. Can't see dynamic form
 
 # Steven Fernandez:
 
-Finish security. developing his ui customization. 
+Finished security. developing his ui customization such as dynamic forms and record types
