@@ -1,6 +1,6 @@
 # Abdulloh Yoldoshev:
 
-Finished security.
+Finished security. Started designed page layouts. Working on UI customization. 
 
 # Ali Akam:
 
