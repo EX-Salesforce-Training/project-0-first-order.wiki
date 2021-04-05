@@ -9,8 +9,7 @@ Worked on ui.
 
 # Anand Joshi:
 
-Finish security. 
-Study for exam.
+Finished security. Studied for exam. Working on UI.
 
 # Danny Tran:
 
