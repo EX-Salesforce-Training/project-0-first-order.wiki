@@ -16,6 +16,7 @@ Finished security. Studied for exam. Working on UI.
 
 Finish security, working on ui.
 Implemented record type, dynamic form.
+Roadblock how to incorporate what we learn with useful business logic.
 
 # Jared Longnecker:
 
