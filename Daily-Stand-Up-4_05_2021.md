@@ -10,7 +10,7 @@ Fixing up how the layout looks for certain tabs now.
 
 # Anand Joshi:
 
-Finished security - permission sets & roles. Studied for exam. Working on UI.
+Finished security - permission sets & roles. Studied for exam. Working on UI customization.
 
 # Danny Tran:
 
