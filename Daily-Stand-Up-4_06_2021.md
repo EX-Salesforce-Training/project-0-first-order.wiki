@@ -12,10 +12,10 @@
 * Going back and addressing issues that were identified in the 1-on-1 yesterday: assigning more permissions, flesh out the role hierarchy some more, establishing more security measures like implementing more sharing rules.
 
 # Danny Tran:
-*Finish developing ui
-  *put in record type and dynamic form
-*page layout wouldn't change base on record type 
-  *overcomes it with dynamic form
+* Finish developing ui
+  * put in record type and dynamic form
+* page layout wouldn't change base on record type 
+  * overcomes it with dynamic form
 
 # Jared Longnecker:
 * Record type added.
