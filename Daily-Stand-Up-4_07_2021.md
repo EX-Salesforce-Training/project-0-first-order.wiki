@@ -13,7 +13,6 @@
 # Danny Tran:
 * Tried to make a Home page to my app with lightning app builder
   Not really sure what to put on there
-* Does TrailHeads UI.
 * Study up some SOQL
 * Read through dangitgit
 
