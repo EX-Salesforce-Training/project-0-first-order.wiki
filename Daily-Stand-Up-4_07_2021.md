@@ -10,6 +10,7 @@
 # Anand Joshi:
 * Aside from the challenges, continued addressing issues identified in the 1-on-1 
 * Also working on UI customization today 
+* Continue learning Apex
 
 # Danny Tran:
 * Tried to make a Home page to my app with lightning app builder
