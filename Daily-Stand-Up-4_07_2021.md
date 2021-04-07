@@ -8,7 +8,8 @@
 * Touch up project.
 
 # Anand Joshi:
-* Aside from the challenges, continued working on addressing issues identified in the 1-on-1, should also work on UI customization today. 
+* Aside from the challenges, continued addressing issues identified in the 1-on-1 
+* Also working on UI customization today 
 
 # Danny Tran:
 * Tried to make a Home page to my app with lightning app builder
