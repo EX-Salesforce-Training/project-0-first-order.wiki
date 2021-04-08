@@ -2,7 +2,7 @@
 
 UI Customization: 7
 
-Triggers: 6
+Triggers: 5.5
 
 Testing: 6
 
