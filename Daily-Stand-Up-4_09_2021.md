@@ -10,13 +10,17 @@
 * Almost Done with github.
 
 # Jared Longnecker:
-* Implemented 1st & 3rd trigger
+* Implemented 1st & 3rd trigger.
   * Submitting a new student will increment charge on account.
   * Roadblock, 1st chaining ids to get to specific values.
   * Roadblock, 3rd inactive user gives trouble.
 
 # Phong Nguyen:
-* 
+* Switching to using account standard object.
+* Implement 1st trigger
+  * Trigger to create contact when account are created.
+* Roadblock, didn't notice standard object does not support dynamic form.
 
 # Steven Fernandez:
-* 
+* Implemented 2 trigger, working on 3rd
+* Roadblock, unsure if trigger meet required complexity.
