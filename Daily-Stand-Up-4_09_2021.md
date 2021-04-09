@@ -1,5 +1,6 @@
 # Anand Joshi:
-* 
+* Working on tests for Trigger
+* Roadblock, getting names of custom object.
 
 # Danny Tran:
 * Implemented 2 triggers
@@ -9,7 +10,10 @@
 * Almost Done with github.
 
 # Jared Longnecker:
-* 
+* Implemented 1st & 3rd trigger
+  * Submitting a new student will increment charge on account.
+  * Roadblock, 1st chaining ids to get to specific values.
+  * Roadblock, 3rd inactive user gives trouble.
 
 # Phong Nguyen:
 * 
