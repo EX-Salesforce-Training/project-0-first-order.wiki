@@ -4,7 +4,10 @@
 * Roadblock: Remembering to use API names for custom objects and fields 
 
 # Danny Tran:
-* 
+* Finished with all 3 Triggers
+  * Finish With test
+  * Roadblock, having trouble coming up with some test.
+* Mostly study for test.
 
 # Jared Longnecker:
 * Finish up 2nd Trigger
