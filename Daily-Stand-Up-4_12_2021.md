@@ -7,10 +7,9 @@
 * Finished with all 3 Triggers
   * Finish With test
   * Roadblock, having trouble coming up with some test.
-* Mostly study for test.
 
 # Jared Longnecker:
-* Finish up 2nd Trigger
+* Finish up 2nd Trigger and all test
   * Roadblock, needing to query after changes made by DML.
 
 # Phong Nguyen:
