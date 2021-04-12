@@ -7,10 +7,15 @@
 * 
 
 # Jared Longnecker:
-* 
+* Finish up 2nd Trigger
+  * Roadblock, needing to query after changes made by DML.
 
 # Phong Nguyen:
-* 
+* Finish 2 Triggers.
+  * Roadblock, before deleting trigger needed to use trigger.old to access data. Solved by using visual code debugger.
+
 
 # Steven Fernandez:
-* 
+* Finish 2 Triggers.
+  * Designing the 3rd trigger.
+  * Roadblock, brain storming idea for trigger. A SOQL query confusion.
