@@ -10,4 +10,4 @@ GitHub: 4
 
 ### Week 2 Velocity
 
-90
+60
