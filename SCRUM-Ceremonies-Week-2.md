@@ -1,9 +1,9 @@
 # Daily Standup
-- [ ] Monday
-- [ ] Tuesday
-- [ ] Wednesday
-- [ ] Thursday
-- [ ] Friday
+* [x] Monday
+* [ ] Tuesday
+* [ ] Wednesday
+* [ ] Thursday
+* [ ] Friday
 
 # Retrospective
-- [ ] Done
+* [ ] Done
