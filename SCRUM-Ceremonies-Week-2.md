@@ -1,5 +1,5 @@
 # Daily Standup
-- [ - ] Monday
+#[checkbox:checked] Monday
 - [ ] Tuesday
 - [ ] Wednesday
 - [ ] Thursday
