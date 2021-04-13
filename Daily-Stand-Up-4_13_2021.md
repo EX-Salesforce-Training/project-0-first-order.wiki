@@ -10,7 +10,7 @@
 
 # Jared Longnecker:
 * Bulkify tests.
-* Restructuring trigger to meet best practice. 
+* Restructuring trigger handler to meet best practice. 
 
 # Phong Nguyen:
 * Finish one more trigger.
