@@ -12,7 +12,13 @@
 * Restructuring trigger to meet best practice. 
 
 # Phong Nguyen:
-* 
+* Finish one more trigger.
+  * fix parameter handler.
+* Working on 1st tests.
+* Roadblock, parameter passing was giving trouble.
+  * Utilized debugger to solve roadblock.
 
 # Steven Fernandez:
-* 
+* Finished with all triggers.
+  * working on first trigger test.
+* Roadblock, brainstorming how to test certain trigger taking sometime.
