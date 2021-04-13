@@ -1,7 +1,8 @@
 # Anand Joshi:
 * Redo Triggers
   * Thought up of new Trigger ideas
-  * Roadblock, Figuring out how to match name between objects.
+  * Roadblock: Figuring out the syntax to create an account for an employee when that employee is created. 
+  * Also focus on today's material 
 
 # Danny Tran:
 * 
