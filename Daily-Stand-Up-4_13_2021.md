@@ -5,7 +5,8 @@
 * Also focus on today's material 
 
 # Danny Tran:
-* 
+* Fixed up tests and trigger handler to meet best practices.
+  * Roadblock, how to get everything in a couple of query.
 
 # Jared Longnecker:
 * Bulkify tests.
