@@ -1,5 +1,5 @@
 # Anand Joshi:
-* Sick, still working on triggers
+* Sick, still working on triggers.
 * Worked on the slides.
 
 # Danny Tran:
