@@ -5,5 +5,7 @@
 * [ ] Thursday
 * [ ] Friday
 
+# Story Points
+
 # Retrospective
 * [ ] Done
