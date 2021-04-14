@@ -3,8 +3,9 @@
 * Worked on the slides.
 
 # Danny Tran:
-* Added validation rules to credit card
+* Added validation rules to credit card.
   * Roadblock, tried to cover everything with one rule. Failed and put everything in 4 rules.
+* Added more comments onto code.
 * Worked on the slides.
 
 # Jared Longnecker:
