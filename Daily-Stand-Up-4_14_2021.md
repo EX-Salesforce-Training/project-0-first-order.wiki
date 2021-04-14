@@ -1,9 +1,11 @@
 # Anand Joshi:
 * Sick, still working on triggers
+* Worked on the slides.
 
 # Danny Tran:
 * Added validation rules to credit card
   * Roadblock, tried to cover everything with one rule. Failed and put everything in 4 rules.
+* Worked on the slides.
 
 # Jared Longnecker:
 * Finish up presentation
