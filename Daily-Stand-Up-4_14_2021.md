@@ -2,7 +2,8 @@
 * Sick, still working on triggers
 
 # Danny Tran:
-* 
+* Added validation rules to credit card
+  * Roadblock, tried to cover everything with one rule. Failed and put everything in 4 rules.
 
 # Jared Longnecker:
 * Finish up presentation
@@ -17,3 +18,4 @@
 # Steven Fernandez:
 * Finish test 1, working on test 2
   * Roadblock, test class startTest/stopTest was giving trouble.
+* Worked on slides.
