@@ -1,5 +1,5 @@
 # Anand Joshi:
-* 
+* Sick, still working on triggers
 
 # Danny Tran:
 * 
