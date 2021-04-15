@@ -1,8 +1,16 @@
 # Anand Joshi:
-* 
+* He was sick.
 
 # Danny Tran:
-* 
+* Work with Process Automation features.
+* Finished with:
+  * 2 Validation Rules.
+  * 1 Approval Process.
+  * 1 Flow.
+  * 1 Workflow.
+* Attempted:
+  * Process Builder
+* Roadblock, figuring out how to get specific record.
 
 # Jared Longnecker:
 * Bulkify 1 Trigger
