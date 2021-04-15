@@ -22,10 +22,14 @@
 * Roadblock, needing an email template.
 
 # Phong Nguyen:
+* Planning out Process Automation.
 * Finished with:
   * 2 Validation rules.
   * 1 Workflow.
 
 # Steven Fernandez:
 * Planning out Process Automation.
-* put 
+* Played with:
+  * Validation rules.
+  * Workflow
+  * Process Builder.
