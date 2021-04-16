@@ -1,6 +1,3 @@
-# Anand Joshi:
-* 
-
 # Danny Tran:
 * 
 
