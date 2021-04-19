@@ -10,5 +10,8 @@
 - Sales & Service Cloud: 7
 - Presentation: 6
 
+#Velocity
+- 38/48
+
 # Retrospective
 * [ ] Done
