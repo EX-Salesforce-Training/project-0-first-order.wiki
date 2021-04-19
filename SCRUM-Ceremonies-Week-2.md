@@ -14,4 +14,4 @@
 - 38/48
 
 # Retrospective
-* [ ] Done
+* [x] Done
