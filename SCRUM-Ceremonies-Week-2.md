@@ -1,9 +1,9 @@
 # Daily Standup
 * [x] Monday
 * [x] Tuesday
-* [ ] Wednesday
-* [ ] Thursday
-* [ ] Friday
+* [x] Wednesday
+* [x] Thursday
+* [x] Friday
 
 # Story Points
 - Process Automation: 6
