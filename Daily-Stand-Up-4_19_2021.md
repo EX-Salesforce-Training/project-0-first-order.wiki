@@ -8,7 +8,7 @@
 * Study most of the weekend.
 
 # Phong Nguyen:
-* Roadblock, email suddenly stop working.
+* Roadblock, email workflow suddenly stop working.
 * Redid the org.
 * Finish all part of process automation.
 * Study most of the weekend.
