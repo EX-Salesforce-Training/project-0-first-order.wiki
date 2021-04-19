@@ -14,7 +14,7 @@
 
 - Optional Deploy: 8
 
-#Velocity
+# Velocity
 - 
 
 # Retrospective
