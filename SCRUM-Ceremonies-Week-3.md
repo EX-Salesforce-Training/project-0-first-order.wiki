@@ -1,21 +1,17 @@
 # Daily Standup
 * [x] Monday
 * [x] Tuesday
-* [ ] Wednesday
-* [ ] Thursday
-* [ ] Friday
+* [x] Wednesday
+* [x] Thursday
+* [x] Friday
 
 # Story Points
-- Presentation: 6
+- Design: 6
 - Visualforce page: 6
-- Apex controller: 8
-- Testing: 8
-- Extra declarative customization: 4
-
-- Optional Deploy: 8
+- Study: 4
 
 # Velocity
-- 
+- 16
 
 # Retrospective
-* [ ] Done
+* [x] Done
